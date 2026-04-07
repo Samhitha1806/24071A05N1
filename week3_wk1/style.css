@@ -1,0 +1,101 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Segoe UI", sans-serif;
+}
+/* Navbar - Flexbox */
+nav {
+background: #3456f2;
+color: white;
+padding: 15px 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+nav b {
+font-size: 20px;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin-left: 15px;
+padding: 6px 10px;
+border-radius: 6px;
+}
+nav a:hover {
+background: #3e3e5e;
+}
+/* Container */
+.container {
+max-width: 900px;
+margin: auto;
+padding: 40px 20px;
+}
+h2 {
+text-align: center;
+margin-bottom: 20px;
+}
+/* Form Box */
+.form-box {
+max-width: 350px;
+margin: auto;
+text-align: center;
+}
+input {
+width: 100%;
+padding: 12px;
+margin-bottom: 12px;
+border: 1px solid #bbb;
+border-radius: 6px;
+}
+button {
+padding: 10px 16px;
+border: none;
+background: #0051ff;
+color: white;
+border-radius: 6px;
+cursor: pointer;
+}
+button:hover {
+background: #003fb8;
+}
+/* Catalog Grid */
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1f
+r));
+gap: 25px;
+}
+.card {
+border: 1px solid #ddd;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+box-shadow: 0px 4px 8px rgba(0,0,0,0.06);
+}
+.card img {
+width: 100%;
+height: 160px;
+object-fit: cover;
+border-radius: 8px;
+margin-bottom: 10px;
+}
+
+/* Cart Items Grid */
+.cart-item {
+display: grid;
+grid-template-columns: 2fr 1fr auto;
+gap: 10px;
+padding: 12px;
+border: 1px solid #ddd;
+margin-bottom: 10px;
+border-radius: 6px;
+}
+/* Responsive */
+@media(max-width:600px){
+nav {
+flex-direction: column;
+gap: 10px;
+}
+}
